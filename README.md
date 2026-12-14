@@ -179,7 +179,7 @@ I enjoy building practical software systems and working across data analytics, f
 
 <div align="center">
 
-### 🤖 AI & Technology
+🤖 AI & Technology
 
 <img src="https://img.shields.io/badge/TRACK-AI%20%26%20TECHNOLOGY-7C3AED?style=flat-square" alt="track"/>
 
@@ -187,24 +187,25 @@ I enjoy building practical software systems and working across data analytics, f
 <tr>
 
 <td align="center" width="33%">
-<a href="images/AI-CERTIFICATE.jpg"><img src="images/AI-CERTIFICATE.jpg" width="290" alt="AI Certificate"/></a><br/>
-<b>AI / Machine Learning Certificate</b><br/>
-<img src="https://img.shields.io/badge/AI%20%26%20ML-7C3AED?style=flat-square&logo=openai&logoColor=white" alt="AI & ML"/><br/>
-<a href="images/AI-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-7C3AED?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
+<b>TATA – GenAI Powered Data Analytics Job Simulation</b><br/>
+<img src="https://img.shields.io/badge/GENERATIVE%20AI-7C3AED?style=flat-square&logo=openai&logoColor=white" alt="GenAI"/><br/>
+<a href="https://github.com/HarshShigvan/certificate-repository/blob/main/TATA_GenAI%20Powered%20Data%20Analytics%20Job%20Simulation/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_6910d16f188b9e61c0734a1c_1785942475702_completion_certificate.pdf">
+<img src="https://img.shields.io/badge/VIEW-CERTIFICATE-7C3AED?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/>
+</a>
 </td>
 
 <td align="center" width="33%">
-<a href="images/PYTHON-CERTIFICATE.jpg"><img src="images/PYTHON-CERTIFICATE.jpg" width="290" alt="Python Certificate"/></a><br/>
-<b>Python Certificate</b><br/>
+<b>Python – HackerRank (Basic)</b><br/>
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/><br/>
-<a href="images/PYTHON-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-7C3AED?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
+<a href="https://github.com/HarshShigvan/certificate-repository/blob/main/Python/python_basic%20certificate.pdf">
+<img src="https://img.shields.io/badge/VIEW-CERTIFICATE-7C3AED?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/>
+</a>
 </td>
 
 <td align="center" width="33%">
-<a href="images/ML-CERTIFICATE.jpg"><img src="images/ML-CERTIFICATE.jpg" width="290" alt="Machine Learning Certificate"/></a><br/>
 <b>Machine Learning Certificate</b><br/>
 <img src="https://img.shields.io/badge/MACHINE%20LEARNING-7C3AED?style=flat-square&logo=scikitlearn&logoColor=white" alt="ML"/><br/>
-<a href="images/ML-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-7C3AED?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
+<img src="https://img.shields.io/badge/COMING-SOON-999999?style=for-the-badge" alt="Coming Soon"/>
 </td>
 
 </tr>
@@ -220,36 +221,19 @@ I enjoy building practical software systems and working across data analytics, f
 
 <div align="center">
 
-### 📊 Data Analytics & Digital Skills
+📊 Data Analytics & Digital Skills
 
 <img src="https://img.shields.io/badge/TRACK-DATA%20%26%20ANALYTICS-0A66C2?style=flat-square" alt="track"/>
 
-<table>
-<tr>
+<table> <tr>
 
-<td align="center" width="33%">
-<a href="images/SQL-CERTIFICATE.jpg"><img src="images/SQL-CERTIFICATE.jpg" width="290" alt="SQL Certificate"/></a><br/>
-<b>SQL / Data Analytics</b><br/>
-<img src="https://img.shields.io/badge/SQL-0A66C2?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/><br/>
-<a href="images/SQL-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0A66C2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>HackerRank – SQL (Basic, Intermediate & Advanced)</b><br/> <img src="https://img.shields.io/badge/SQL-0A66C2?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/HackerRank%20SQL%20Basic/sql_basic%20certificate.pdf">Basic</a> | <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/HackerRank%20SQL%20Intermediate/sql_intermediate%20certificate.pdf">Intermediate</a> | <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/HackerRank%20SQL%20Advanced/sql_advanced%20certificate.pdf">Advanced</a> </td>
 
-<td align="center" width="33%">
-<a href="images/POWERBI-CERTIFICATE.jpg"><img src="images/POWERBI-CERTIFICATE.jpg" width="290" alt="Power BI Certificate"/></a><br/>
-<b>Power BI</b><br/>
-<img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/><br/>
-<a href="images/POWERBI-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0A66C2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>Power BI Certificate</b><br/> <img src="https://img.shields.io/badge/POWER%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/><br/> <img src="https://img.shields.io/badge/COMING-SOON-999999?style=for-the-badge" alt="Coming Soon"/> </td>
 
-<td align="center" width="33%">
-<a href="images/DATA-ANALYTICS-CERTIFICATE.jpg"><img src="images/DATA-ANALYTICS-CERTIFICATE.jpg" width="290" alt="Data Analytics Certificate"/></a><br/>
-<b>Data Analytics</b><br/>
-<img src="https://img.shields.io/badge/DATA%20ANALYTICS-0A66C2?style=flat-square&logo=googleanalytics&logoColor=white" alt="Data Analytics"/><br/>
-<a href="images/DATA-ANALYTICS-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0A66C2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>Deloitte – Data Analytics Job Simulation</b><br/> <img src="https://img.shields.io/badge/DATA%20ANALYTICS-0A66C2?style=flat-square&logo=googleanalytics&logoColor=white" alt="Data Analytics"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/Deloitte%20Data%20Analytics/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6910d16f188b9e61c0734a1c_1786282819470_completion_certificate.pdf"> <img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0A66C2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/> </a> </td>
 
-</tr>
-</table>
+</tr> </table>
 
 </div>
 
@@ -261,36 +245,19 @@ I enjoy building practical software systems and working across data analytics, f
 
 <div align="center">
 
-### 💻 Web Development & IT
+💻 Web Development & IT
 
 <img src="https://img.shields.io/badge/TRACK-WEB%20%26%20DEVELOPMENT-0891B2?style=flat-square" alt="track"/>
 
-<table>
-<tr>
+<table> <tr>
 
-<td align="center" width="33%">
-<a href="images/REACT-CERTIFICATE.jpg"><img src="images/REACT-CERTIFICATE.jpg" width="290" alt="React Certificate"/></a><br/>
-<b>React Development</b><br/>
-<img src="https://img.shields.io/badge/REACT-0891B2?style=flat-square&logo=react&logoColor=white" alt="React"/><br/>
-<a href="images/REACT-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>HackerRank – Frontend Developer (React)</b><br/> <img src="https://img.shields.io/badge/REACT-0891B2?style=flat-square&logo=react&logoColor=white" alt="React"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/frontend/frontend_developer_react%20certificate.pdf"> <img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/> </a> </td>
 
-<td align="center" width="33%">
-<a href="images/WEB-DEVELOPMENT-CERTIFICATE.jpg"><img src="images/WEB-DEVELOPMENT-CERTIFICATE.jpg" width="290" alt="Web Development Certificate"/></a><br/>
-<b>Web Development</b><br/>
-<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0891B2?style=flat-square&logo=html5&logoColor=white" alt="Web Development"/><br/>
-<a href="images/WEB-DEVELOPMENT-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>Web Development for Beginners</b><br/> <img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0891B2?style=flat-square&logo=html5&logoColor=white" alt="Web Development"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/Web%20Development%20for%20Beginners%20Certificate/Web%20Development%20for%20Beginners%20Certificate.pdf"> <img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/> </a> <br/><br/> <b>Additional Skills</b><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/JavaScript/javascript_basic%20certificate.pdf">JavaScript Basic</a> | <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/frontend/css%20certificate.pdf">CSS Basic</a> </td>
 
-<td align="center" width="33%">
-<a href="images/GITHUB-CERTIFICATE.jpg"><img src="images/GITHUB-CERTIFICATE.jpg" width="290" alt="GitHub Certificate"/></a><br/>
-<b>Git & GitHub</b><br/>
-<img src="https://img.shields.io/badge/GIT%20%26%20GITHUB-0891B2?style=flat-square&logo=github&logoColor=white" alt="GitHub"/><br/>
-<a href="images/GITHUB-CERTIFICATE.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>Git & GitHub</b><br/> <img src="https://img.shields.io/badge/GIT%20%26%20GITHUB-0891B2?style=flat-square&logo=github&logoColor=white" alt="GitHub"/><br/> <img src="https://img.shields.io/badge/COMING-SOON-999999?style=for-the-badge" alt="Coming Soon"/> </td>
 
-</tr>
-</table>
+</tr> </table>
 
 </div>
 
@@ -302,33 +269,18 @@ I enjoy building practical software systems and working across data analytics, f
 
 <div align="center">
 
-### 📈 Professional Development
+📈 Professional Development
 
 <img src="https://img.shields.io/badge/TRACK-PROFESSIONAL-059669?style=flat-square" alt="track"/>
 
 <table>
 <tr>
 
-<td align="center" width="33%">
-<a href="images/PROFESSIONAL-CERTIFICATE-1.jpg"><img src="images/PROFESSIONAL-CERTIFICATE-1.jpg" width="290" alt="Professional Certificate"/></a><br/>
-<b>Professional Development</b><br/>
-<img src="https://img.shields.io/badge/PROFESSIONAL%20SKILLS-059669?style=flat-square" alt="Professional"/><br/>
-<a href="images/PROFESSIONAL-CERTIFICATE-1.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-059669?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>HackerRank – Software Engineer</b><br/> <img src="https://img.shields.io/badge/PROFESSIONAL%20SKILLS-059669?style=flat-square" alt="Professional"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/Software_engineer/software_engineer%20certificate.pdf"> <img src="https://img.shields.io/badge/VIEW-CERTIFICATE-059669?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/> </a> </td>
 
-<td align="center" width="33%">
-<a href="images/PROFESSIONAL-CERTIFICATE-2.jpg"><img src="images/PROFESSIONAL-CERTIFICATE-2.jpg" width="290" alt="Professional Certificate"/></a><br/>
-<b>Career & Technical Skills</b><br/>
-<img src="https://img.shields.io/badge/CAREER%20SKILLS-059669?style=flat-square" alt="Career"/><br/>
-<a href="images/PROFESSIONAL-CERTIFICATE-2.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-059669?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>HackerRank – Software Engineer Intern</b><br/> <img src="https://img.shields.io/badge/CAREER%20SKILLS-059669?style=flat-square" alt="Career"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/Software_engineer/software_engineer_intern%20certificate.pdf"> <img src="https://img.shields.io/badge/VIEW-CERTIFICATE-059669?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/> </a> </td>
 
-<td align="center" width="33%">
-<a href="images/PROFESSIONAL-CERTIFICATE-3.jpg"><img src="images/PROFESSIONAL-CERTIFICATE-3.jpg" width="290" alt="Professional Certificate"/></a><br/>
-<b>Professional Learning</b><br/>
-<img src="https://img.shields.io/badge/LEARNING-059669?style=flat-square" alt="Learning"/><br/>
-<a href="images/PROFESSIONAL-CERTIFICATE-3.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-059669?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="33%"> <b>HackerRank – Problem Solving (Basic)</b><br/> <img src="https://img.shields.io/badge/PROBLEM%20SOLVING-059669?style=flat-square" alt="Problem Solving"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/problem_solving_basic%20certificate/problem_solving_basic%20certificate.pdf"> <img src="https://img.shields.io/badge/VIEW-CERTIFICATE-059669?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/> </a> </td>
 
 </tr>
 </table>
@@ -343,59 +295,38 @@ I enjoy building practical software systems and working across data analytics, f
 
 <div align="center">
 
-### 🌍 Community & Learning
+🌍 Community & Learning
 
 <img src="https://img.shields.io/badge/TRACK-COMMUNITY-F59E0B?style=flat-square" alt="track"/>
 
 <table>
 <tr>
 
-<td align="center" width="50%">
-<a href="images/COMMUNITY-CERTIFICATE-1.jpg"><img src="images/COMMUNITY-CERTIFICATE-1.jpg" width="330" alt="Community Certificate"/></a><br/>
-<b>Community & Learning</b><br/>
-<img src="https://img.shields.io/badge/LEARNING-F59E0B?style=flat-square" alt="Learning"/><br/>
-<a href="images/COMMUNITY-CERTIFICATE-1.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="50%"> <b>TATA – Cybersecurity Analyst Job Simulation</b><br/> <img src="https://img.shields.io/badge/CYBERSECURITY-F59E0B?style=flat-square" alt="Cybersecurity"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/TATA_Cybersecurity%20Analyst%20Job%20Simulation/gmf3ypEXBj3wvfQWC_ifobHAoMjQs9s6bKS_6910d16f188b9e61c0734a1c_1762714081975_completion_certificate.pdf"> <img src="https://img.shields.io/badge/VIEW-CERTIFICATE-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/> </a> </td>
 
-<td align="center" width="50%">
-<a href="images/COMMUNITY-CERTIFICATE-2.jpg"><img src="images/COMMUNITY-CERTIFICATE-2.jpg" width="330" alt="Community Certificate"/></a><br/>
-<b>Technical Learning</b><br/>
-<img src="https://img.shields.io/badge/TECHNICAL%20LEARNING-F59E0B?style=flat-square" alt="Technical Learning"/><br/>
-<a href="images/COMMUNITY-CERTIFICATE-2.jpg"><img src="https://img.shields.io/badge/VIEW-CERTIFICATE-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="50%"> <b>HackerRank – REST API (Intermediate)</b><br/> <img src="https://img.shields.io/badge/TECHNICAL%20LEARNING-F59E0B?style=flat-square" alt="Technical Learning"/><br/> <a href="https://github.com/HarshShigvan/certificate-repository/blob/main/rest_api_intermediate%20certificate/rest_api_intermediate%20certificate.pdf"> <img src="https://img.shields.io/badge/VIEW-CERTIFICATE-F59E0B?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/> </a> </td>
 
-</tr>
-</table>
+</tr> </table>
 
 </div>
 
 <br/>
 
----
-
 <!-- ═══════════════════════ LEARNING MILESTONES ═══════════════════════ -->
 
 <div align="center">
 
-### 🏅 Learning Milestones
+🏅 Learning Milestones
 
 <img src="https://img.shields.io/badge/PLATFORM-GITHUB-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
 
-<table>
-<tr>
+<table> <tr>
 
-<td align="center" width="50%">
-<img src="images/LEARNING-MILESTONE-1.png" width="330" alt="Learning Milestone"/><br/>
-<a href="images/LEARNING-MILESTONE-1.png"><img src="https://img.shields.io/badge/VIEW-MILESTONE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="50%"> <img src="images/LEARNING-MILESTONE-1.png" width="330" alt="Learning Milestone"/><br/> <a href="images/LEARNING-MILESTONE-1.png"><img src="https://img.shields.io/badge/VIEW-MILESTONE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a> </td>
 
-<td align="center" width="50%">
-<img src="images/LEARNING-MILESTONE-2.png" width="330" alt="Learning Milestone"/><br/>
-<a href="images/LEARNING-MILESTONE-2.png"><img src="https://img.shields.io/badge/VIEW-MILESTONE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a>
-</td>
+<td align="center" width="50%"> <img src="images/LEARNING-MILESTONE-2.png" width="330" alt="Learning Milestone"/><br/> <a href="images/LEARNING-MILESTONE-2.png"><img src="https://img.shields.io/badge/VIEW-MILESTONE-0891B2?style=for-the-badge&logo=googledocs&logoColor=white" alt="View"/></a> </td>
 
-</tr>
-</table>
+</tr> </table>
 
 <br/>
 
@@ -405,8 +336,6 @@ I enjoy building practical software systems and working across data analytics, f
 <br/><br/>
 
 </div>
-
----
 
 ### 📜 VERIFIED LEARNING PORTFOLIO
 
